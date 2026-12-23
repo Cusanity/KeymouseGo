@@ -63,6 +63,7 @@ scripts/
 plugins/
 logs/
 !assets/
+KeymouseGo.exe
 
 # Nuitka
 KeymouseGo.build
